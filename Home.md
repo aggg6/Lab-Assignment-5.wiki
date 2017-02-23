@@ -1,2 +1,6 @@
 ![](https://github.com/aggg6/Lab-Assignment-5/blob/master/Documentation/Wireframes/MapPage.png)
 ![](https://github.com/aggg6/Lab-Assignment-5/blob/master/Documentation/Wireframes/SignUp.png)
+![](https://github.com/aggg6/Lab-Assignment-5/blob/master/Documentation/Screenshots/MapPage.PNG)
+![](https://github.com/aggg6/Lab-Assignment-5/blob/master/Documentation/Screenshots/MapPageHighZoom.PNG)
+![](https://github.com/aggg6/Lab-Assignment-5/blob/master/Documentation/Screenshots/MapPageZoom.PNG)
+![](https://github.com/aggg6/Lab-Assignment-5/blob/master/Documentation/Screenshots/SignUpPage.PNG)
